@@ -59,17 +59,6 @@ Todas as listas permitem **adicionar, remover e reordenar** linhas.
 
 > Dica: para exportar PNG, prefira **enviar** as imagens em vez de usar URL. Imagens de outros sites sem CORS bloqueiam a exportação. Uploads grandes são redimensionados automaticamente.
 
-## Publicar no GitHub Pages
-
-1. Crie um repositório e envie todo o conteúdo desta pasta (incluindo `.nojekyll`).
-2. Em **Settings → Pages**, escolha *Deploy from a branch*, branch `main`, pasta `/ (root)`.
-3. Acesse `https://SEU-USUARIO.github.io/NOME-DO-REPO/` — ex.: https://regulusanon.github.io/WikiPerson_emulator/.
-
-Para rodar localmente, basta abrir `pt/index.html` no navegador ou servir a pasta:
-```bash
-python3 -m http.server 8000   # http://localhost:8000
-```
-
 ## Sobre o wikitexto
 
 - **`Infobox person` (inglês):** usa `{{birth date and age}}`, `{{death date and age}}`, `{{birth year and age}}`, `{{marriage}}`, `{{plainlist}}`/`{{hlist}}` e `{{URL}}`. Nome completo, apelidos e campos personalizados vão para `| module = {{Infobox | child = yes …}}`.
