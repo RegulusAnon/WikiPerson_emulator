@@ -51,17 +51,6 @@ Chaque liste permet d’**ajouter, supprimer et réordonner** des lignes.
 
 > Astuce : pour l’export PNG, **importez** les images plutôt que d’utiliser des URL. Les images d’autres sites sans CORS bloquent l’export. Les images volumineuses sont redimensionnées automatiquement.
 
-## Publier sur GitHub Pages
-
-1. Créez un dépôt et poussez tout le contenu de ce dossier (y compris `.nojekyll`).
-2. Dans **Settings → Pages**, choisissez *Deploy from a branch*, branche `main`, dossier `/ (root)`.
-3. Ouvrez `https://VOTRE-UTILISATEUR.github.io/NOM-DU-DEPOT/`.
-
-En local, il suffit d’ouvrir `fr/index.html` dans un navigateur ou de servir le dossier :
-```bash
-python3 -m http.server 8000   # http://localhost:8000
-```
-
 ## À propos du wikicode
 
 - **`Infobox person` (anglais) :** utilise `{{birth date and age}}`, `{{death date and age}}`, `{{birth year and age}}`, `{{marriage}}`, `{{plainlist}}`/`{{hlist}}` et `{{URL}}`. Le nom complet, les surnoms et les champs personnalisés vont dans `| module = {{Infobox | child = yes …}}`.
