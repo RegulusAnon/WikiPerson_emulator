@@ -7,6 +7,14 @@ Funciona direto do GitHub / GitHub Pages: sem backend, sem build, sem servidor.
 
 > **Powered by Patheon Team**
 
+## 🌐 Demonstração online
+
+**Abra o editor em português:** https://regulusanon.github.io/WikiPerson_emulator/pt/
+
+- Todos os idiomas: **[Português](https://regulusanon.github.io/WikiPerson_emulator/pt/)** · [English](https://regulusanon.github.io/WikiPerson_emulator/en/) · [Español](https://regulusanon.github.io/WikiPerson_emulator/es/) · [Français](https://regulusanon.github.io/WikiPerson_emulator/fr/) · [Русский](https://regulusanon.github.io/WikiPerson_emulator/ru/)
+- Detectar o idioma do navegador automaticamente: https://regulusanon.github.io/WikiPerson_emulator/
+- Código-fonte: https://github.com/RegulusAnon/WikiPerson_emulator
+
 ## Recursos
 
 - **Pré-visualização em tempo real**, dentro de um artigo de exemplo (título, texto, caixa flutuando à direita) ou só a caixa
@@ -50,6 +58,17 @@ Todas as listas permitem **adicionar, remover e reordenar** linhas.
 5. **Salvar JSON** guarda o trabalho em arquivo; **Carregar JSON** restaura. Os arquivos funcionam em qualquer idioma.
 
 > Dica: para exportar PNG, prefira **enviar** as imagens em vez de usar URL. Imagens de outros sites sem CORS bloqueiam a exportação. Uploads grandes são redimensionados automaticamente.
+
+## Publicar no GitHub Pages
+
+1. Crie um repositório e envie todo o conteúdo desta pasta (incluindo `.nojekyll`).
+2. Em **Settings → Pages**, escolha *Deploy from a branch*, branch `main`, pasta `/ (root)`.
+3. Acesse `https://SEU-USUARIO.github.io/NOME-DO-REPO/` — ex.: https://regulusanon.github.io/WikiPerson_emulator/.
+
+Para rodar localmente, basta abrir `pt/index.html` no navegador ou servir a pasta:
+```bash
+python3 -m http.server 8000   # http://localhost:8000
+```
 
 ## Sobre o wikitexto
 

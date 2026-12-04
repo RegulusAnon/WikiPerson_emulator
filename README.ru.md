@@ -7,6 +7,14 @@
 
 > **Powered by Patheon Team**
 
+## 🌐 Онлайн-демо
+
+**Открыть редактор на русском:** https://regulusanon.github.io/WikiPerson_emulator/ru/
+
+- Все языки: [Português](https://regulusanon.github.io/WikiPerson_emulator/pt/) · [English](https://regulusanon.github.io/WikiPerson_emulator/en/) · [Español](https://regulusanon.github.io/WikiPerson_emulator/es/) · [Français](https://regulusanon.github.io/WikiPerson_emulator/fr/) · **[Русский](https://regulusanon.github.io/WikiPerson_emulator/ru/)**
+- Автоопределение языка браузера: https://regulusanon.github.io/WikiPerson_emulator/
+- Исходный код: https://github.com/RegulusAnon/WikiPerson_emulator
+
 ## Возможности
 
 - **Предпросмотр в реальном времени** — внутри условной статьи (заголовок, текст, карточка справа) или только карточка
@@ -50,6 +58,17 @@
 5. **Сохранить JSON** сохраняет работу в файл; **Загрузить JSON** восстанавливает её. Файлы работают на любом языке интерфейса.
 
 > Совет: для экспорта в PNG **загружайте** изображения, а не указывайте ссылки. Изображения с других сайтов без CORS блокируют экспорт. Большие изображения уменьшаются автоматически.
+
+## Публикация на GitHub Pages
+
+1. Создайте репозиторий и загрузите всё содержимое этой папки (включая `.nojekyll`).
+2. В **Settings → Pages** выберите *Deploy from a branch*, ветку `main`, папку `/ (root)`.
+3. Откройте `https://ВАШ-ЛОГИН.github.io/ИМЯ-РЕПОЗИТОРИЯ/` — например: https://regulusanon.github.io/WikiPerson_emulator/.
+
+Локально достаточно открыть `ru/index.html` в браузере или запустить сервер:
+```bash
+python3 -m http.server 8000   # http://localhost:8000
+```
 
 ## О викитексте
 
