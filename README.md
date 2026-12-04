@@ -51,17 +51,6 @@ Every list supports **add, remove and reorder**.
 
 > Tip: for PNG export, **upload** images rather than using URLs. Images from other sites without CORS block canvas export. Large uploads are resized automatically.
 
-## Deploy on GitHub Pages
-
-1. Create a repository and push the whole content of this folder (including `.nojekyll`).
-2. Go to **Settings → Pages**, choose *Deploy from a branch*, branch `main`, folder `/ (root)`.
-3. Open `https://YOUR-USER.github.io/REPO-NAME/`.
-
-To run locally, just open `en/index.html` in a browser, or serve the folder:
-```bash
-python3 -m http.server 8000   # http://localhost:8000
-```
-
 ## About the wikitext
 
 - **`Infobox person` (English):** uses `{{birth date and age}}`, `{{death date and age}}`, `{{birth year and age}}`, `{{marriage}}`, `{{plainlist}}`/`{{hlist}}` and `{{URL}}`. Full name, nicknames and custom fields go into `| module = {{Infobox | child = yes …}}`.
