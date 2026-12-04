@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru" data-ui="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wikibox Person Emulator</title>
+<meta name="description" content="Статический редактор карточек персоналий: предпросмотр, экспорт в PNG и викитекст.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='3' fill='%23f8f9fa' stroke='%23a2a9b1' stroke-width='2'/%3E%3Crect x='6' y='6' width='20' height='4' fill='%23a2a9b1'/%3E%3Crect x='6' y='13' width='6' height='3' fill='%23c8ccd1'/%3E%3Crect x='14' y='13' width='12' height='3' fill='%23c8ccd1'/%3E%3Crect x='6' y='19' width='6' height='3' fill='%23c8ccd1'/%3E%3Crect x='14' y='19' width='12' height='3' fill='%23c8ccd1'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/app.css">
+<link rel="stylesheet" href="../assets/css/infobox.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div><h1 id="brand-title">Wikibox Person Emulator</h1><small id="brand-tag"></small></div>
+  </div>
+  <nav class="actions">
+    <button type="button" class="btn" id="t-example"></button>
+    <button type="button" class="btn" id="t-reset"></button>
+    <button type="button" class="btn" id="t-save"></button>
+    <button type="button" class="btn" id="t-load"></button>
+    <input type="file" id="t-file" accept="application/json,.json" hidden>
+    <button type="button" class="btn" id="t-wiki"></button>
+    <button type="button" class="btn primary" id="t-png"></button>
+  </nav>
+  <div class="langs"><a href="../pt/" hreflang="pt">PT</a><a href="../en/" hreflang="en">EN</a><a href="../es/" hreflang="es">ES</a><a href="../fr/" hreflang="fr">FR</a><a href="../ru/" hreflang="ru" class="on">RU</a></div>
+</header>
+
+<main class="main">
+  <aside class="editor" id="editor" aria-label="Editor"></aside>
+  <section class="stage">
+    <div class="stage-bar">
+      <h2 id="stage-title"></h2>
+      <label class="toggle"><input type="checkbox" id="art-toggle"> <span id="art-label"></span></label>
+      <div class="seg"><button type="button" id="v-desktop" class="on"></button><button type="button" id="v-mobile"></button></div>
+    </div>
+    <div id="preview" class="page"></div>
+    <p class="foot" id="foot"></p>
+  </section>
+</main>
+
+<div class="modal" id="wt-modal" role="dialog" aria-modal="true" aria-labelledby="wt-title">
+  <div class="box">
+    <header>
+      <h3 id="wt-title"></h3>
+      <label class="toggle"><span id="wt-tpl-label"></span> <select id="wt-tpl" style="width:auto"></select></label>
+    </header>
+    <textarea id="wt-text" spellcheck="false" readonly></textarea>
+    <footer>
+      <button type="button" class="btn" id="wt-dl"></button>
+      <button type="button" class="btn primary" id="wt-copy"></button>
+      <button type="button" class="btn" id="wt-close"></button>
+    </footer>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/vendor/html2canvas.min.js"></script>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/render.js"></script>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

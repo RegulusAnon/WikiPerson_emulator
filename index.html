@@ -8,7 +8,9 @@
   (function () {
     var saved = null; try { saved = localStorage.getItem('wpe:lang'); } catch (e) {}
     var langs = (navigator.languages || [navigator.language || 'en']).join(',').toLowerCase();
-    var target = saved || (/(^|,)pt/.test(langs) ? 'pt' : 'en');
+    var supported = ['pt', 'en', 'es', 'fr', 'ru'];
+    var first = langs.split(',').map(function (l) { return l.slice(0, 2); }).filter(function (l) { return supported.indexOf(l) > -1; })[0];
+    var target = (saved && supported.indexOf(saved) > -1) ? saved : (first || 'en');
     location.replace('./' + target + '/');
   })();
 </script>
@@ -22,7 +24,7 @@
 <body>
   <div class="card">
     <h1>Wikibox Person Emulator</h1>
-    <p><a href="./pt/">Português</a><a href="./en/">English</a></p>
+    <p><a href="./pt/">Português</a><a href="./en/">English</a><a href="./es/">Español</a><a href="./fr/">Français</a><a href="./ru/">Русский</a></p>
     <small>Powered by Patheon Team</small>
   </div>
 </body>

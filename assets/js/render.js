@@ -82,7 +82,7 @@
   function fmtDate(p, L) {
     if (p.y === null) return '';
     if (p.m && p.d) return L.fmt.full(p.d, L.months[p.m - 1], p.y);
-    if (p.m) return L.fmt.my(L.months[p.m - 1], p.y);
+    if (p.m) return L.fmt.my((L.monthsNom || L.months)[p.m - 1], p.y);
     return String(p.y);
   }
   function bounds(p) {
@@ -260,11 +260,12 @@
     var bd = s.birth.text ? plain(s.birth.text) : fmtDate(parts(s.birth), L);
     var dd = dead ? (s.death.text ? plain(s.death.text) : fmtDate(parts(s.death), L)) : '';
     var occ = vals(s.occupations).map(plain);
-    var joinWord = L === window.WPE_I18N.pt ? ' e ' : ' and ';
+    var A = L.article, joinWord = ' ' + A.and + ' ';
     var occStr = occ.length > 1 ? occ.slice(0, -1).join(', ') + joinWord + occ[occ.length - 1] : (occ[0] || '');
+    occStr = occStr ? occStr.charAt(0).toLowerCase() + occStr.slice(1) : '';
     var nat = plain(s.nationality);
-    var desc = L === window.WPE_I18N.pt ? [occStr.charAt(0).toLowerCase() + occStr.slice(1), nat.toLowerCase()].filter(Boolean).join(' ')
-                                        : [nat, occStr ? occStr.charAt(0).toLowerCase() + occStr.slice(1) : ''].filter(Boolean).join(' ');
+    if (!A.keepNatCase) nat = nat.toLowerCase();
+    var desc = (A.natFirst ? [nat, occStr] : [occStr, nat]).filter(Boolean).join(' ');
     var name = esc(plain(s.name)) || '…';
     var lead = L.article.lead({ name: name, bd: esc(bd), dd: esc(dd), dead: dead, desc: esc(desc) }).replace(/\s+/g, ' ').replace(' .', '.');
     return '<h1 class="wpe-title">' + name + '</h1><div class="wpe-body">' + infobox(s, L) +

@@ -203,7 +203,7 @@
         var day = el('input', { type: 'number', min: 1, max: 31, placeholder: U.opt.day, value: getP(state, f.k + '.day') || '' });
         var mon = el('select');
         mon.append(el('option', { value: '', text: U.opt.month }));
-        L.months.forEach(function (m, idx) {
+        (L.monthsNom || L.months).forEach(function (m, idx) {
           var op = el('option', { value: String(idx + 1), text: m });
           if (String(getP(state, f.k + '.month')) === String(idx + 1)) op.selected = true;
           mon.append(op);
@@ -344,7 +344,7 @@
     var m = $('#wt-modal'), ta = $('#wt-text'), sel = $('#wt-tpl');
     function gen() { ta.value = R.wikitext(state, sel.value, window.WPE_I18N[sel.value]); }
     sel.onchange = gen;
-    if (!sel.dataset.init) { sel.value = LANG; sel.dataset.init = '1'; }
+    if (!sel.dataset.init) { sel.value = LANG === 'pt' ? 'pt' : 'en'; sel.dataset.init = '1'; }
     gen(); m.classList.add('open'); ta.focus(); ta.setSelectionRange(0, 0);
   }
 
