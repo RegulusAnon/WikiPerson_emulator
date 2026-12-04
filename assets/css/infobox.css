@@ -1,0 +1,124 @@
+/* Wikibox Person Emulator — biography infobox styles
+ * Recreates the look of classic encyclopedia person infoboxes (independent implementation).
+ * Powered by Patheon Team */
+
+.wpe-article {
+  font-family: sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #202122;
+  background: #fff;
+}
+.wpe-article p { margin: 0.5em 0 1em; }
+.wpe-title {
+  font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif Pro', serif;
+  font-weight: normal;
+  font-size: 1.8em;
+  line-height: 1.375;
+  margin: 0 0 0.25em;
+  padding: 0 0 0.1em;
+  border-bottom: 1px solid #a2a9b1;
+  color: #000;
+}
+.wpe-h2 {
+  font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif Pro', serif;
+  font-weight: normal;
+  font-size: 1.5em;
+  line-height: 1.375;
+  margin: 1em 0 0.25em;
+  padding: 0;
+  border-bottom: 1px solid #a2a9b1;
+  color: #000;
+  overflow: hidden;
+}
+.wpe-body::after { content: ''; display: block; clear: both; }
+
+/* ---- the infobox ---- */
+.infobox {
+  border: 1px solid #a2a9b1;
+  border-spacing: 3px;
+  background-color: #f8f9fa;
+  color: #202122;
+  margin: 0.5em 0 0.5em 1em;
+  padding: 0.2em;
+  float: right;
+  clear: right;
+  font-size: 88%;
+  line-height: 1.5em;
+  width: 22em;
+  font-family: sans-serif;
+  border-collapse: separate;
+}
+.wpe-standalone .infobox { float: none; margin: 0; font-size: 12.32px; }
+.infobox th, .infobox td {
+  vertical-align: top;
+  text-align: left;
+  padding: 1px 2px;
+}
+.infobox .infobox-above {
+  font-size: 125%;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.3em;
+  padding: 0.2em 0.2em 0.1em;
+}
+.infobox .infobox-above .honorific-prefix,
+.infobox .infobox-above .honorific-suffix {
+  font-size: 77%;
+  font-weight: normal;
+  line-height: 1.4em;
+}
+.infobox .infobox-image,
+.infobox .infobox-full-data,
+.infobox .infobox-header { text-align: center; }
+.infobox .infobox-image { padding: 2px 0; }
+.infobox .infobox-image img { max-width: 100%; height: auto; vertical-align: middle; display: inline-block; }
+.infobox .infobox-caption { padding-top: 0.2em; line-height: 1.5em; }
+.infobox .infobox-header { font-weight: bold; padding: 0.15em 0.3em; }
+.infobox .infobox-label {
+  font-weight: bold;
+  padding-right: 0.65em;
+  white-space: normal;
+  min-width: 4.6em;
+}
+.infobox .infobox-data { padding-left: 0; }
+.infobox .infobox-full-data img.ib-sig { max-width: 100%; height: auto; }
+.infobox .nickname { display: block; }
+.infobox .nowrap { white-space: nowrap; }
+
+/* links */
+.infobox a, .wpe-article a {
+  color: #3366cc;
+  text-decoration: none;
+  background: none;
+  cursor: pointer;
+}
+.infobox a:hover, .wpe-article a:hover { text-decoration: underline; }
+.infobox a.ib-ext { color: #3366cc; }
+
+/* plainlist / hlist */
+.infobox .plainlist ul, .infobox .hlist ul {
+  margin: 0; padding: 0; list-style: none; line-height: inherit;
+}
+.infobox .plainlist li { margin: 0; }
+.infobox .hlist ul { display: inline; }
+.infobox .hlist li { display: inline; margin: 0; }
+.infobox .hlist li:not(:last-child)::after { content: ' · '; font-weight: bold; }
+
+/* mobile behaviour (like encyclopedia mobile skins) */
+.wpe-mobile .wpe-article { font-size: 15px; }
+.wpe-mobile .infobox {
+  float: none;
+  width: 100% !important;
+  margin: 0.5em 0 1em;
+  font-size: 88%;
+  box-sizing: border-box;
+}
+@media (max-width: 600px) {
+  .wpe-article .infobox {
+    float: none;
+    width: 100% !important;
+    margin: 0.5em 0 1em;
+    box-sizing: border-box;
+  }
+}

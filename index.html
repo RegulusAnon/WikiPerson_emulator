@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wikibox Person Emulator</title>
+<script>
+  (function () {
+    var saved = null; try { saved = localStorage.getItem('wpe:lang'); } catch (e) {}
+    var langs = (navigator.languages || [navigator.language || 'en']).join(',').toLowerCase();
+    var target = saved || (/(^|,)pt/.test(langs) ? 'pt' : 'en');
+    location.replace('./' + target + '/');
+  })();
+</script>
+<style>
+  body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#eef0f3;color:#202122}
+  .card{background:#fff;border:1px solid #d7dbe0;border-radius:10px;padding:28px 34px;text-align:center}
+  a{display:inline-block;margin:6px;padding:8px 16px;border-radius:6px;background:#3366cc;color:#fff;text-decoration:none}
+  small{color:#6b7280}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Wikibox Person Emulator</h1>
+    <p><a href="./pt/">Português</a><a href="./en/">English</a></p>
+    <small>Powered by Patheon Team</small>
+  </div>
+</body>
+</html>
