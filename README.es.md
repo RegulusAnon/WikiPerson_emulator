@@ -51,17 +51,6 @@ Todas las listas permiten **añadir, eliminar y reordenar** filas.
 
 > Consejo: para exportar a PNG, **sube** las imágenes en lugar de usar URL. Las imágenes de otros sitios sin CORS bloquean la exportación. Las imágenes grandes se redimensionan automáticamente.
 
-## Publicar en GitHub Pages
-
-1. Crea un repositorio y sube todo el contenido de esta carpeta (incluido `.nojekyll`).
-2. En **Settings → Pages**, elige *Deploy from a branch*, rama `main`, carpeta `/ (root)`.
-3. Abre `https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/`.
-
-Para usarlo en local basta con abrir `es/index.html` en el navegador o servir la carpeta:
-```bash
-python3 -m http.server 8000   # http://localhost:8000
-```
-
 ## Sobre el wikitexto
 
 - **`Infobox person` (inglés):** usa `{{birth date and age}}`, `{{death date and age}}`, `{{birth year and age}}`, `{{marriage}}`, `{{plainlist}}`/`{{hlist}}` y `{{URL}}`. El nombre completo, los apodos y los campos personalizados van en `| module = {{Infobox | child = yes …}}`.
